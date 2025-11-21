@@ -1,0 +1,145 @@
+body{
+    background-color: rgb(224, 252, 253);
+}
+form{
+  display:flex;
+  flex-direction: column;
+  gap:60px; border: 3px solid rgba(0, 0, 0, 1);
+  width: 500px; margin: 0px auto;
+  border-radius: 30px;
+  align-items: center;
+  background-color: white;
+  text-align: center;
+  font-size: 25px;
+}
+h1{
+  text-align: center;
+}
+
+#email{
+  font-size: 25px;
+  border: 3px solid rgba(42, 191, 180);
+}
+
+#password{
+  font-size: 25px;
+  border: 3px solid rgba(42, 191, 180);
+}
+#s{
+  font-size: 25px;
+  border:3px solid rgb(0, 0, 0);
+  background-color: rgba(42, 191, 180);
+}
+
+#firsname{
+  font-size: 25px;
+  border:3px solid rgba(42, 191, 180);
+}
+
+#lastname{
+  font-size: 25px;
+  border:3px solid rgba(42, 191, 180);
+}
+
+#birthdate{
+  font-size: 25px;
+  border:3px solid rgba(42, 191, 180);
+}
+
+a{
+  color: black;
+}
+
+
+
+
+
+#v{
+  text-decoration: none;
+  font-size: 25px;
+  color: rgb(255, 255, 255)
+}
+
+div:has(> blockquote) {
+  background-color: #c2c2c28a;
+  padding: 15px;
+  border-radius: 15px;
+  width: 40%;
+  font-size: 30px;
+}
+
+div.gauche{
+  margin: 20px auto 100px 40px;
+}
+
+div.droite{
+  margin: 10px 40px 100px auto;
+  padding-right: 20px;
+}
+
+blockquote p::before {
+  content: "\201C";
+}
+
+blockquote p::after {
+  content: "\201D";
+}
+  
+blockquote + p {
+  text-align: right;
+}
+
+#phrase_de_fin{
+  text-align: center;
+  color:rgb(253, 209, 13)
+}
+
+#i{
+  font-size: 50px;
+  font-weight: 900;
+}
+#fin_mot{
+  font-weight:1000;
+  font-size: 100px;
+}
+
+#footer {
+    display:flex;
+}  
+
+#image{
+    display: flex;
+    justify-content: flex-start;
+    margin:10px;
+}
+.coords{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 70px;
+    padding-top: 20px;
+}
+.coord{
+    display: flex;
+    gap: 200px;
+}
+
+#text{
+    display: flex;
+    justify-content: center;
+}
+.a{
+    text-align: center;
+    text-decoration: black;
+    color: rgb(255, 255, 255);
+}
+#color{
+    background-color:rgb(188, 184, 179);
+    border: 5px solid black;
+    border-radius: 10px;
+    padding: 20px 0;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    color: white;
+}
