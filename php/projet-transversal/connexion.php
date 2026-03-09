@@ -26,7 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             header("Location: pageAccueil.php");
             exit();
         } else {
-            $error = "Mot de passe incorrect";
+            $error = "Utilisateur non trouvé";
         }
     } else {
         $error = "Utilisateur non trouvé";
